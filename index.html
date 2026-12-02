@@ -180,8 +180,7 @@ h2{font-family:var(--serif);font-weight:900;font-size:clamp(40px,4.4vw,60px);lin
 .story h3{font-family:var(--serif);font-size:24px;margin:0 0 6px;line-height:1.4}
 .story p{margin:0;font-size:20px;line-height:1.7;color:var(--ink-2)}
 .story .kind{font-size:20px;color:var(--seal);font-weight:700;display:block;margin-bottom:2px}
-.quote{margin:56px 0 0;padding:44px 48px 40px 72px;background:var(--ink);color:#f3ecdf;font-family:var(--serif);font-size:clamp(26px,2.6vw,34px);line-height:1.6;font-weight:700;position:relative}
-.quote::before{content:"「";position:absolute;left:14px;top:-6px;font-size:80px;color:var(--seal)}
+.quote{margin:56px 0 0;padding:44px 56px 40px;background:var(--ink);color:#f3ecdf;font-family:var(--serif);font-size:clamp(26px,2.6vw,34px);line-height:1.6;font-weight:700;position:relative}
 .quote cite{display:block;font-style:normal;font-family:var(--sans);font-size:20px;font-weight:400;color:#cfd3dd;margin-top:16px}
 
 /* ---------- courses ---------- */
@@ -210,6 +209,7 @@ h2{font-family:var(--serif);font-weight:900;font-size:clamp(40px,4.4vw,60px);lin
 footer{background:#161e31;color:#e9e3d6;padding:56px 0 64px}
 footer .wrap{display:flex;flex-direction:column;gap:10px}
 footer p{margin:0;font-size:20px}
+footer .flinks{display:flex;flex-wrap:wrap;gap:8px 40px}
 footer a{color:#fff;font-weight:700;text-underline-offset:4px}
 footer .who{font-family:var(--serif);font-size:24px;margin-bottom:12px}
 
@@ -263,7 +263,7 @@ img.fade{transition:opacity .5s}
   .chop>span:first-child{font-size:42px}
   .clist li{grid-template-columns:1fr;gap:2px}
   .bars li{grid-template-columns:96px 1fr 52px}
-  .quote{padding:48px 24px 36px 52px}
+  .quote{padding:40px 24px 36px}
 }
 @media (max-width:560px){body{word-break:normal;overflow-wrap:anywhere}}
 @media (prefers-reduced-motion:reduce){
@@ -572,10 +572,12 @@ img.fade{transition:opacity .5s}
 <footer>
   <div class="wrap">
     <p class="who">鍾小惠 Vicky｜台中市數位知識經濟協會 秘書長</p>
-    <p>本網頁由 <a href="https://www.tava-ai.com/" target="_blank" rel="noopener">TAVA AI</a> 製作</p>
-    <p>出品人 <a href="https://www.bymyway.com/" target="_blank" rel="noopener">大樹教練</a></p>
-    <p>友善連結 <a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">榮樹下</a></p>
-    <p><a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a></p>
+    <div class="flinks">
+      <p>本網頁由 <a href="https://www.tava-ai.com/" target="_blank" rel="noopener">TAVA AI</a> 製作</p>
+      <p>出品人 <a href="https://www.bymyway.com/" target="_blank" rel="noopener">大樹教練</a></p>
+      <p>友善連結 <a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">榮樹下</a></p>
+        <p><a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a></p>
+    </div>
   </div>
 </footer>
 
