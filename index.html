@@ -96,7 +96,7 @@ h2{font-family:var(--serif);font-weight:900;font-size:clamp(40px,4.4vw,60px);lin
 .ledger .cell{padding:36px 32px 32px;border-right:1.5px solid rgba(243,236,223,.5);position:relative}
 .ledger .cell:last-child{border-right:0}
 .ledger .label{font-size:20px;letter-spacing:.12em;color:#f0b3a6;margin:0 0 10px}
-.stat{font-family:var(--serif);font-weight:900;font-size:clamp(64px,6.4vw,92px);line-height:1;display:flex;align-items:baseline;gap:6px}
+.stat{font-family:var(--serif);font-weight:900;font-size:clamp(56px,5vw,76px);line-height:1;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
 .stat .unit{font-size:28px;font-family:var(--sans);font-weight:500;margin-left:6px}
 .stat-num{display:inline-flex}
 .stat-digit{display:inline-block;height:1em;overflow:hidden;line-height:1}
@@ -104,7 +104,8 @@ h2{font-family:var(--serif);font-weight:900;font-size:clamp(40px,4.4vw,60px);lin
 .stat-digit .reel span{height:1em}
 [data-motion="ready"] .reel{transform:translateY(0);transition:none}
 [data-motion="running"] .reel{transform:translateY(calc(var(--end) * -1em));transition:transform 1s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--stat)*70ms + var(--pos)*45ms)}
-.ledger p.note{font-size:20px;color:#cfd3dd;margin:14px 0 0;line-height:1.6}
+.ledger .cell{min-width:0}
+.ledger p.note{word-break:normal;overflow-wrap:break-word;font-size:20px;color:#cfd3dd;margin:14px 0 0;line-height:1.6}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .yearbox{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:64px;align-items:center}
 .bars{list-style:none;margin:0;padding:0}
@@ -128,6 +129,7 @@ h2{font-family:var(--serif);font-weight:900;font-size:clamp(40px,4.4vw,60px);lin
 
 /* ---------- career ---------- */
 .career .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.career .grid>div:first-child{position:sticky;top:110px}
 .nowcard{background:var(--sheet);border:1.5px solid var(--ink);padding:36px;position:relative}
 .nowcard h3{font-family:var(--serif);font-size:34px;margin:6px 0 8px}
 .nowcard .tag{font-size:20px;color:var(--seal);font-weight:700;letter-spacing:.1em}
@@ -146,7 +148,7 @@ h2{font-family:var(--serif);font-weight:900;font-size:clamp(40px,4.4vw,60px);lin
 .era{font-size:20px;color:var(--ink-2);margin:0 0 18px}
 
 /* ---------- expertise bento ---------- */
-.bento{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:auto auto;gap:20px;align-items:start}
+.bento{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:auto auto;gap:20px;align-items:stretch}
 .card{background:var(--sheet);border:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden}
 .card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#e7dccb}
 .card .body{padding:24px 26px 28px}
@@ -215,6 +217,15 @@ footer .who{font-family:var(--serif);font-size:24px;margin-bottom:12px}
 .totop.show{opacity:1;pointer-events:auto}
 
 img.fade{transition:opacity .5s}
+
+
+/* 寬螢幕：深色帶與紅色跑馬燈內縮成圓角版塊，不再貼滿兩側 */
+@media (min-width:1500px){
+  .numbers,.cases{margin:0 48px;border-radius:24px}
+  .marquee{margin:0 48px;border-radius:14px}
+  section{padding:96px 0}
+}
+@media (max-width:1100px){.career .grid>div:first-child{position:static}}
 
 /* ---------- responsive ---------- */
 @media (max-width:1100px){
@@ -353,7 +364,7 @@ img.fade{transition:opacity .5s}
         </ul>
       </div>
       <figure>
-        <img data-slot="IMG-001" src="images/slot-img-001.webp" width="1600" height="900" loading="lazy" decoding="async" alt="一疊通過審查的補助計畫書，封面蓋著紅色核定印章">
+        <img data-slot="IMG-001" src="images/slot-img-001-v2.webp" width="1600" height="900" loading="lazy" decoding="async" alt="一疊通過審查的補助計畫書，封面蓋著紅色核定印章">
       </figure>
     </div>
   </div>
@@ -389,7 +400,7 @@ img.fade{transition:opacity .5s}
             <figcaption>玩劇島 VR 體驗遊戲劇本討論</figcaption>
           </figure>
           <figure>
-            <img data-slot="IMG-002" src="images/slot-img-002.webp" width="1600" height="900" loading="lazy" decoding="async" alt="計畫書與紅色印章象徵二十年的補助輔導歷程">
+            <img data-slot="IMG-002" src="images/slot-img-002-v2.webp" width="1600" height="900" loading="lazy" decoding="async" alt="計畫書與紅色印章象徵二十年的補助輔導歷程">
             <figcaption>從提案、審查到結案</figcaption>
           </figure>
         </div>
@@ -552,7 +563,7 @@ img.fade{transition:opacity .5s}
       </ul>
     </div>
     <figure>
-      <img data-slot="IMG-003" src="images/slot-img-003.webp" width="1600" height="900" loading="lazy" decoding="async" alt="企業主與顧問在桌前一起攤開補助計畫書討論">
+      <img data-slot="IMG-003" src="images/slot-img-003-v2.webp" width="1600" height="900" loading="lazy" decoding="async" alt="企業主與顧問在桌前一起攤開補助計畫書討論">
     </figure>
   </div>
 </section>
