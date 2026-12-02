@@ -1,0 +1,35 @@
+[
+  {
+    "id": "IMG-001",
+    "file": "images/slot-img-001.webp",
+    "section": "01 重點數字（歷年通過件數旁）",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "A neat stack of bound government grant proposal documents on a wooden desk in a small Taichung consulting office, the top cover marked with a round vermilion approval seal impression, a fountain pen and reading glasses beside it, morning light through a window. warm editorial illustration in gouache and ink on cream textured paper, deep navy ink (#1f2a44) linework, vermilion seal red (#c0302a) as the single accent, soft natural light, calm and optimistic mood, generous negative space, no text, no numbers, no logos, no watermark.",
+    "caption": "一疊通過審查的補助計畫書，封面蓋著紅色核定印章。",
+    "alt": "一疊通過審查的補助計畫書，封面蓋著紅色核定印章"
+  },
+  {
+    "id": "IMG-002",
+    "file": "images/slot-img-002.webp",
+    "section": "02 計畫年表（照片列右側）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A visual metaphor of two decades of industry support projects: a winding path of paper documents across a table, starting with early digital-content CD-ROMs and film reels, passing through smartphones and VR headsets, and ending with a small solar panel, a leaf and an AI chip, a vermilion seal stamped at each milestone. warm editorial illustration in gouache and ink on cream textured paper, deep navy ink (#1f2a44) linework, vermilion seal red (#c0302a) as the single accent, soft natural light, calm and optimistic mood, generous negative space, no text, no numbers, no logos, no watermark.",
+    "caption": "計畫書與印章串起二十年的補助輔導歷程。",
+    "alt": "計畫書與紅色印章象徵二十年的補助輔導歷程"
+  },
+  {
+    "id": "IMG-003",
+    "file": "images/slot-img-003.webp",
+    "section": "06 聯絡",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Two small-business owners, a middle-aged factory owner in a work jacket and a young product manager, sitting across a table from a friendly consultant seen from behind, an open proposal document and a laptop with simple bar charts between them, teacups on the table, bright welcoming meeting room. warm editorial illustration in gouache and ink on cream textured paper, deep navy ink (#1f2a44) linework, vermilion seal red (#c0302a) as the single accent, soft natural light, calm and optimistic mood, generous negative space, no text, no numbers, no logos, no watermark.",
+    "caption": "企業主與顧問一起攤開補助計畫書討論。",
+    "alt": "企業主與顧問在桌前一起攤開補助計畫書討論"
+  }
+]
